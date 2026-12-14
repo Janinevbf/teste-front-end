@@ -1,68 +1,37 @@
-#  Econverse - (Desafio Front-End)
+# Econverse — Desafio Front-end
 
-Este repositório contém a implementação de um e-commerce para a **Econverse**, desenvolvido com foco em alta fidelidade visual (**Pixel Perfect** ao protótipo do Figma), responsividade completa para múltiplos dispositivos e arquitetura limpa de componentes utilizando **React, Vite e Sass**.
+Implementação de uma interface de e-commerce baseada em um protótipo do Figma, com foco em fidelidade visual, componentização e experiência responsiva.
 
----
+## Objetivo
 
-## Protótipo e Fidelidade Visual (Pixel Perfect)
+Reproduzir a experiência de uma loja virtual, organizando a interface em componentes reutilizáveis e apresentando produtos de forma dinâmica.
 
-O projeto foi construído respeitando milimetricamente os requisitos de design fornecidos:
-* **Tipografia**: Utilização da fonte `Poppins` com pesos `300`, `400`, `500`, `600` e `700`.
-* **Cores Principais**: Roxo (`#2A225B`), Amarelo de Destaque (`#F7CA11`), Azul de Ação (`#3049B2` / `#3F51B5`) e Cinzas de Suporte (`#F4F4F4`, `#DEDEDE`).
-* **Layout & Grids**: Alinhamento estrito dos blocos de cabeçalho, banners de promoção, navegação de categorias, vitrines de produtos, marcas parceiras e rodapé institucional.
+## Funcionalidades
 
----
+- Layout responsivo para desktop, tablet e dispositivos móveis.
+- Cabeçalho com busca, navegação e categorias.
+- Banner principal e vitrines de produtos.
+- Carregamento de produtos a partir de um arquivo JSON.
+- Modal de detalhes do produto com controle de quantidade.
+- Estados de carregamento e tratamento de erros.
+- Newsletter com validação e aceite de termos.
+- Elementos de navegação e rodapé institucional.
 
-##  Tecnologias e Ferramentas Utilizadas
+## Tecnologias
 
-* **React (v18+)**: Construção da interface declarativa e baseada em componentes.
-* **TypeScript**: Tipagem estática para garantia de previsibilidade do código e interfaces de dados.
-* **Vite**: Bundler e servidor de desenvolvimento ultra-rápido.
-* **Sass / SCSS (Modules)**: Estilização modularizada (`.module.scss`) com suporte a variáveis, aninhamento (nesting) e pré-processamento sem poluição global do DOM.
-* **Fetch API**: Consumo assíncrono do arquivo `produtos.json` para renderização dinâmica da vitrine.
+- React
+- TypeScript
+- Vite
+- Sass / SCSS Modules
+- Fetch API
+- JSON
 
----
-
-##  Funcionalidades Implementadas
-
-1. **Cabeçalho (Header)**:
-   * Barra superior com selos de garantia e frete.
-   * Campo de busca, menu de categorias e navegação principal.
-   
-2. **Banner Principal & Categorias**:
-   * Banner de promoções com chamada para ação (*CTA*).
-   * Lista interativa de categorias com ícones dedicados.
-
-3. **Vitrine de Produtos (Product Shelf)**:
-   * Carregamento dinâmico de produtos via requisição HTTP (`produtos.json`).
-   * Estados visuais de **Loading** e **Tratamento de Erros**.
-   * Cards responsivos com preços formatados para a moeda brasileira (`R$`).
-
-4. **Modal de Produto (Product Modal)**:
-   * Modal interativo acionado ao clicar em um produto da vitrine.
-   * Controle dinâmico de quantidade com limites mínimos.
-   * Exibição detalhada de foto, nome, preço e descrição curta.
-   * Fechamento via botão dedicado ou clique no backdrop.
-
-5. **Rodapé Institucional (Footer)**:
-   * Formulário de Newsletter com validação e aceite de termos.
-   * Ícones de redes sociais estilizados em SVG.
-   * Divisor vertical alinhado e grupos de links (Institucional, Ajuda e Termos).
-   * Faixa de Direitos Autorais (Copyright).
-
-6. **Responsividade & Acessibilidade**:
-   * Layout totalmente adaptável para Mobile, Tablet e Desktop.
-   * Prevenção de estouro de scroll lateral (`overflow-x: hidden`).
-   * Rótulos acessíveis (`aria-label`) em elementos interativos.
-
----
-
-##  Arquitetura de Pastas
+## Organização
 
 ```text
 src/
-├── assets/            # imagens, logos e ícones locais
-├── components/        # componentes 
+├── assets/
+├── components/
 │   ├── Banner/
 │   ├── Brands/
 │   ├── Categories/
@@ -71,24 +40,30 @@ src/
 │   ├── PartnersBanners/
 │   ├── ProductModal/
 │   └── ProductShelf/
-├── styles/            # estilos globais e variáveis SCSS
-│   ├── _variables.scss
-│   └── global.scss
-├── App.tsx            # componente raiz e gerenciamento de estados globais
-└── main.tsx           # ponto de entrada da aplicação React
+├── styles/
+├── App.tsx
+└── main.tsx
 ```
 
+## Como executar
 
-## Como Executar o Projeto Localmente
-1-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+```bash
+git clone https://github.com/Janinevbf/teste-front-end.git
+cd teste-front-end
+npm install
+npm run dev
+```
 
-2-cd seu-repositorio
+Para gerar a versão de produção:
 
-3- npm install ou bun install
+```bash
+npm run build
+```
 
-4- npm run dev ou bun run dev
+## Competências demonstradas
 
-5-Abra http://localhost:5173
+Desenvolvimento de interfaces com React e TypeScript, componentização, consumo de dados, gerenciamento de estados de interface, responsividade, estilização modular e atenção a detalhes de UI/UX.
 
+## Status
 
-## Desenvolvido por Janine Vitoria para o Desafio Técnico de Front-End Econverse.
+Projeto de portfólio desenvolvido a partir de um desafio de front-end.
